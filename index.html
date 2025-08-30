@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dvina — Privacy & Terms</title>
+  <meta name="description" content="Dvina official pages: Privacy Policy and Terms of Use.">
+  <style>
+    :root { --bg:#fafafa; --fg:#222; --muted:#6b7280; --card:#ffffff; --border:#e5e7eb; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+      color: var(--fg);
+      background: radial-gradient(1200px 800px at 80% -10%, #eef2ff 0%, transparent 60%), var(--bg);
+      line-height: 1.6;
+    }
+    .wrap {
+      min-height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 3rem 1.25rem;
+    }
+    .card {
+      width: 100%;
+      max-width: 760px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.06);
+      padding: 2rem;
+    }
+    header h1 {
+      margin: 0 0 .25rem 0;
+      font-size: clamp(28px, 4vw, 40px);
+      letter-spacing: .3px;
+    }
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 1.5rem;
+    }
+    @media (min-width: 520px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+    a.button {
+      display: block;
+      text-decoration: none;
+      color: var(--fg);
+      border: 1px solid var(--border);
+      padding: 1rem 1.1rem;
+      border-radius: 12px;
+      background: #fff;
+      transition: transform .08s ease, box-shadow .2s ease, border-color .2s ease;
+      text-align: center;
+      font-weight: 600;
+    }
+    a.button small { display: block; font-weight: 400; color: var(--muted); margin-top: .25rem; }
+    a.button:hover { transform: translateY(-1px); box-shadow: 0 8px 22px rgba(0,0,0,.06); border-color:#d1d5db; }
+    footer {
+      margin-top: 1.75rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.9rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem 1rem;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .muted { color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <header>
+        <h1>Dvina</h1>
+        <p>Official pages · Официальные страницы</p>
+      </header>
+
+      <div class="grid">
+        <a class="button" href="/privacy/">
+          Политика конфиденциальности
+          <small>Privacy Policy</small>
+        </a>
+        <a class="button" href="/terms/">
+          Пользовательское соглашение
+          <small>Terms of Use</small>
+        </a>
+      </div>
+
+      <footer>
+        <span class="muted">© <span id="y"></span> Dvina</span>
+        <span><a class="muted" href="mailto:contact@dvina.app">contact@dvina.app</a></span>
+      </footer>
+    </div>
+  </div>
+  <script>
+    // Set current year
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
